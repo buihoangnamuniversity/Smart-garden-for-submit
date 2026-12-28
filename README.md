@@ -1,6 +1,7 @@
 # Smart Garden Monitoring & Control
 
 Môn: Cơ sở và Ứng dụng IoT
+
 Sinh viên: Bùi Hoàng Nam - MSSV: 19119200
 
 ## Chức năng
